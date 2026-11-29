@@ -23,19 +23,6 @@ pipeline {
         booleanParam(
             name: 'AUTO_BUMP_MINOR',
             defaultValue: true,
-            description: 'Automatically bump the MINOR of the custom version for the next develop iteration.'
-        )
-        string(
-            name: 'NEXT_DEV_VERSION_OVERRIDE',
-            defaultValue: '',
-            description: 'Explicit next custom version MAJOR.MINOR.PATCH. Used only when AUTO_BUMP_MINOR is unchecked.'
-        )
-    }
-
-    parameters {
-        booleanParam(
-            name: 'AUTO_BUMP_MINOR',
-            defaultValue: true,
             description: 'Bump develop to the next MINOR (x.Y+1.0). Uncheck to set the next dev version manually.'
         )
         string(
