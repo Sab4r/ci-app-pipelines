@@ -1,6 +1,6 @@
 final String branchMain       = 'main'
 final String branchDevelop    = 'develop'
-final String repoOwner        = 'apim-gitflow'
+final String repoOwner        = 'Sab4r'
 final String repoName         = 'wso2-apim-app'
 final String repoUrl          = "https://github.com/${repoOwner}/${repoName}.git"
 final String versionPattern   = /\d+\.\d+\.\d+/
@@ -17,19 +17,6 @@ pipeline {
 
     environment {
         GITHUB_APP = 'github-credentials'
-    }
-
-    parameters {
-        booleanParam(
-            name: 'AUTO_BUMP_MINOR',
-            defaultValue: true,
-            description: 'Automatically bump the MINOR of the custom version for the next develop iteration.'
-        )
-        string(
-            name: 'NEXT_DEV_VERSION_OVERRIDE',
-            defaultValue: '',
-            description: 'Explicit next custom version MAJOR.MINOR.PATCH. Used only when AUTO_BUMP_MINOR is unchecked.'
-        )
     }
 
     parameters {
