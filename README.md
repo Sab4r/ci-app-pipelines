@@ -3,7 +3,7 @@
 **Jenkins pipelines automating the Gitflow release lifecycle of
 [`wso2-apim-app`](link)**
 
-Part of the [apim-gitops](hub-link) project. Handles branching, merging,
+Fork [Sab4r](https://github.com/Sab4r) of the [apim-gitops](https://github.com/apim-gitops) project. Handles branching, merging,
 tagging, and cleanup so releases need no manual git operations.
 
 ---
@@ -121,7 +121,7 @@ flowchart LR
 | `release/X.Y.Z` or `hotfix/X.Y.Z` | deleted |
 
 > The push to `main` is what triggers the
-> [`wso2-apim-app` pipeline](https://github.com/apim-gitops/wso2-apim-app#ci-pipeline)
+> [`wso2-apim-app` pipeline](https://github.com/Sab4r/wso2-apim-app#ci-pipeline)
 > (Docker build, push, Helm update).
 
 ---
@@ -157,7 +157,7 @@ flowchart LR
 
 > These pipelines cover the **Gitflow release lifecycle** only. The Docker build,
 > Docker Hub push, and Helm update are handled by the
-> [`wso2-apim-app` pipeline](https://github.com/apim-gitops/wso2-apim-app#ci-pipeline),
+> [`wso2-apim-app` pipeline](https://github.com/Sab4r/wso2-apim-app#ci-pipeline),
 > and the Kubernetes sync by ArgoCD. For the full end-to-end picture, see the
 > [organization README](https://github.com/apim-gitops#architecture).
 

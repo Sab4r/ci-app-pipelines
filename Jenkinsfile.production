@@ -1,6 +1,6 @@
 final String branchMain       = 'main'
 final String branchDevelop    = 'develop'
-final String repoOwner        = 'apim-gitgflow'
+final String repoOwner        = 'Sab4r'
 final String repoName         = 'wso2-apim-app'
 final String repoUrl          = "https://github.com/${repoOwner}/${repoName}.git"
 final String releaseBranchRx  = /^(release|hotfix)\/\d+\.\d+\.\d+$/
